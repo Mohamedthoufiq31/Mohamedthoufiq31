@@ -93,6 +93,7 @@ A collection of <strong>hands-on AWS projects</strong> focused on designing, dep
 
 | 🏅 Certification | Category | Description |
 |:-----------------|:--------:|:------------|
+| ☁️ **AWS Certified Solutions Architect – Associate (SAA-C03)** | AWS Cloud | Earned AWS Certified Solutions Architect – Associate certification, demonstrating knowledge of designing secure, highly available, fault-tolerant, and cost-optimized architectures using AWS services, including EC2, S3, VPC, IAM, RDS, DynamoDB, Lambda, and CloudFront. |
 | ☁️ **AWS Cloud Practitioner Essentials** | AWS Cloud | Completed AWS Cloud Practitioner Essentials covering AWS Global Infrastructure, IAM, Compute, Storage, Networking, Security, Pricing, and AWS Cloud best practices. |
 | ☁️ **AWS SimuLearn – Cloud Practitioner** | AWS Cloud | Completed hands-on AWS SimuLearn focused on practical cloud concepts, AWS services, and real-world cloud implementation. |
 | 🌐 **Cisco Networking Basics** | Networking | Built a strong foundation in IP Addressing, Routing, Switching, TCP/IP, Wireless Networking, DNS, and Cisco Packet Tracer. |
