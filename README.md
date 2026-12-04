@@ -22,9 +22,10 @@ Building secure, scalable, and highly available cloud infrastructure using AWS, 
 
 ## 💫 About Me
 
-I'm an aspiring **Cloud & DevOps Engineer** passionate about designing secure, scalable, and automated cloud infrastructure on AWS.
-
-I enjoy building real-world cloud projects, automating deployments, implementing Infrastructure as Code (IaC), and continuously learning modern DevOps tools and best practices.
+AWS Certified Solutions Architect– Associate and aspiring Cloud DevOps Engineer with hands-on experience in
+AWS infrastructure, Linux administration, and CI/CD automation. Skilled in EC2, S3, IAM, VPC, RDS, Lambda, Cloud
+Watch, Docker, Jenkins, Ansible, and Terraform. Experienced in deploying applications, automating infrastructure, and
+implementing secure, scalable, and highly available cloud solutions.
 
 * 🎓 **B.Tech – Artificial Intelligence & Data Science**
 * ☁️ **Aspiring Cloud & DevOps Engineer**
